@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  direction: rtl;
+   margin: 0;
+  font-family:
+  var(--font-primary);
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  line-height: 1.8;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-fast);
+}
+a:hover {
+  color: var(--color-gold);
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+button, input, textarea, select{
+  font-family: inherit;
+}
+.main-content {
+  min-height: 70vh;
+}
+.section-padding{
+  padding: 80px 0;
+}
+.text-gold {
+  color: var(--color-gold);
+}
+.bg-soft {
+  background-color: var(--color-soft);
+}
+.brand-gold {
+  color: var(--color-gold);
+}
+::selection {
+  background-color: var(--color-gold);
+  color: var(--color-black);
+}
